@@ -1,0 +1,8 @@
+# contoh4_galat_semantik.basaku
+# Conto galat semantik — nyampur teks karo angka
+# BasaKu: Compiler bahasa Jawa
+
+jeneng = "Daffa"
+umur = 21
+gabung = jeneng + umur
+tulis gabung

@@ -1,0 +1,17 @@
+# contoh3_optimasi.basaku
+# Conto constant folding — ekspresi konstan langsung dihitung
+# BasaKu: Compiler bahasa Jawa
+
+# Iki bakal langsung dadi 14 sawise optimasi (2 + 3 * 4)
+asil = 2 + 3 * 4
+
+# Boolean folding: dudu salah -> bener
+gelem = dudu salah
+
+# Iki ora bisa di-fold amarga "cacah" variabel
+cacah = 10
+tambah = cacah + 1
+
+tulis asil
+tulis gelem
+tulis tambah

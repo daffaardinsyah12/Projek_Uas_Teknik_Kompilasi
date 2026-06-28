@@ -1,0 +1,11 @@
+# contoh1_percabangan.basaku
+# Conto program percabangan — ngecek umur
+# BasaKu: Compiler bahasa Jawa
+
+umur = 20
+lamun umur >= 18:
+    tulis "Sugeng rawuh, panjenengan wis diwasa!"
+    tulis "Panjenengan bisa melu milih."
+yen_ora:
+    tulis "Panjenengan isih cilik."
+    tulis "Durung bisa melu milih."

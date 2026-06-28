@@ -1,0 +1,9 @@
+# contoh2_perulangan.basaku
+# Conto program perulangan — ngitung saka nol nganti papat
+# BasaKu: Compiler bahasa Jawa
+
+cacah = 0
+sakjeke cacah < 5:
+    tulis cacah
+    cacah = cacah + 1
+tulis "Rampung muter!"
